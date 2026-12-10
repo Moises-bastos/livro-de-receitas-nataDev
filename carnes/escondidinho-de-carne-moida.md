@@ -36,3 +36,6 @@
 ## Rendimento
 
 Serve aproximadamente 6 porções.
+
+[Voltar à Categoria](.)
+| [Voltar ao Menu Principal](../menu.md)
