@@ -35,4 +35,4 @@
 
 ## Rendimento
 
-Serve aproximadamente
+Serve aproximadamente 6 porções.
