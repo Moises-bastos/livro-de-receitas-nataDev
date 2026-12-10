@@ -28,3 +28,4 @@ Aqui reunimos pratos deliciosos criados pela equipe Nata Dev.
 - [Mousse de Maracujá](sobremesas/mousse-de-maracuja.md)
 - [Pavê de Limão](sobremesas/pave-de-limao.md)
 - [Brownie](sobremesas/brownie.md)
+- [Pé de Moleque](sobremesas/pe-de-moleque.md)
