@@ -29,3 +29,4 @@ Aqui reunimos pratos deliciosos criados pela equipe Nata Dev.
 - [Pavê de Limão](sobremesas/pave-de-limao.md)
 - [Brownie](sobremesas/brownie.md)
 - [Bolo de Cenoura com Cobertura de Chocolate](sobremesas/bolo-de-cenoura.md)
+- [Pé de Moleque](sobremesas/pe-de-moleque.md)
